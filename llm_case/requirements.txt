@@ -1,0 +1,11 @@
+# Core numerics (already present in the project .venv)
+numpy>=1.24
+pandas>=2.0
+
+# Test runner used by the real, on-disk acceptance checkers
+pytest>=7.0
+
+# LLM providers -- install at least one for real runs.
+# (Not needed for scripts/smoke_test.py, which uses no model.)
+anthropic>=0.40
+openai>=1.40

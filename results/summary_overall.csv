@@ -1,0 +1,5 @@
+policy,success,latency,tokens,tool_calls,files,scalar_cost,n_actions,expanded,acrr
+AdaptiveRetrieval,100.0,7.558,410.405,6.645,1.992,22.076,7.645,0.0,1.21
+E3,100.0,5.707,403.355,7.57,0.661,18.551,8.719,0.149,0.545
+FixedReAct,66.942,6.26,403.62,5.653,0.0,17.158,6.653,0.0,1.286
+MaxContextFirst,100.0,13.798,4421.421,15.884,8.455,122.851,16.884,0.0,12.905

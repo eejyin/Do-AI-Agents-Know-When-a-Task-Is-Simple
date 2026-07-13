@@ -1,0 +1,16 @@
+{
+  "MCF_Thorough": {
+    "latency": 22.1,
+    "tokens": 26.8,
+    "tool_calls": 18.0,
+    "files": 10.0,
+    "scalar_cost": 26.4
+  },
+  "ReAct": {
+    "latency": 26.2,
+    "tokens": 16.9,
+    "tool_calls": 9.1,
+    "files": 0.0,
+    "scalar_cost": 17.8
+  }
+}

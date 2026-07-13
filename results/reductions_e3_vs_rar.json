@@ -1,0 +1,8 @@
+{
+  "latency": 24.5,
+  "tokens": 1.7,
+  "tool_calls": -13.9,
+  "files": 66.8,
+  "scalar_cost": 16.0,
+  "n_actions": -14.1
+}
